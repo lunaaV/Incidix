@@ -1,0 +1,29 @@
+
+{
+  "usuarios": [
+    {
+      "id": 1,
+      "email": "admin@incidix.com",
+      "password": "Admin123",
+      "rol": "administrador"
+    },
+    {
+      "id": 2,
+      "email": "usuario@incidix.com",
+      "password": "Usuario123",
+      "rol": "usuario"
+    },
+    {
+      "id": 3,
+      "email": "tecnico@incidix.com",
+      "password": "Tecnico123",
+      "rol": "tecnico"
+    },
+    {
+      "id": 4,
+      "email": "empresa@incidix.com",
+      "password": "Empresa123",
+      "rol": "empresa"
+    }
+  ]
+}
