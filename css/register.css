@@ -1,0 +1,90 @@
+/* REGLAS GENERALES */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100%;
+    margin: 0;
+    background-color: #0a1020;
+    color: #e2e8f0;
+}
+
+/* MAIN */
+main {
+    background-color: #111a2e;
+    border: 1px solid #334155;
+    border-radius: 16px;
+    box-shadow: 0 15px 40px rgba(0, 0, 0, 0.3);
+}
+
+main a {
+    color: #a78bfa;
+}
+
+main a:hover {
+    color: #c4b5fd;
+    text-decoration: underline;
+}
+
+/* TITLES */
+main h1 {
+    color: #f8fafc;
+}
+
+main p#text-muted {
+    font-size: 14px;
+    line-height: 20px;
+    color: #94a3b8;
+}
+
+/* FORM */
+form label {
+    display: block;
+    margin-bottom: 4px;
+    font-size: 14px;
+    line-height: 20px;
+    font-weight: 500;
+    color: #cbd5e1;
+}
+
+form input {
+    width: 100%;
+    padding: 10px 12px;
+    border: 1px solid #334155;
+    border-radius: 8px;
+    background-color: #0a1020;
+    color: #f8fafc;
+    font-size: 14px;
+    line-height: 20px;
+    outline: none;
+}
+
+form input:focus {
+    border-color: #6366f1;
+    box-shadow: 0 0 0 2px #c7d2fe;
+}
+
+form input::placeholder {
+    color: #64748b;
+}
+
+form input:focus {
+    border-color: #8b5cf6;
+    box-shadow: 0 0 0 2px rgba(139, 92, 246, 0.2);
+}
+
+form small {
+    color: #94a3b8;
+}
+
+form button {
+    background: linear-gradient(135deg, #7c3aed, #6366f1);
+    transition: background 0.2s, transform 0.2s;
+}
+
+form button:hover {
+    background: linear-gradient(135deg, #6d28d9, #4f46e5);
+    transform: translateY(-1px);
+}
+

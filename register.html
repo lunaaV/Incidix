@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Crear cuenta</title>
+    <link rel="stylesheet" href="css/register.css">
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="flex min-h-screen items-center justify-center p-6">
+    <main class="w-full max-w-md p-8">
+        <div class="mb-6 flex items-center gap-2">
+            <div class="flex h-9 w-9 items-center justify-center rounded-lg bg-gradient-to-br from-violet-600 to-indigo-500 font-bold text-white shadow-lg shadow-violet-900/30">
+                IX
+            </div>
+            <span class="text-xl font-bold">Incidix</span>
+        </div>
+
+        <h1 class="text-2xl font-bold">Crear cuenta</h1>
+        <p id="text-muted" class="mt-1">Regístrate para enviar y seguir tus incidencias.</p>
+
+        <form class="mt-6 space-y-4">
+            <div class="grid gap-4 sm:grid-cols-2">
+                <div>
+                    <label for="name">Nombre</label>
+                    <input id="name" name="nombre" type="text" required>
+                </div>
+                <div>
+                    <label for="surname">Apellidos</label>
+                    <input id="surname" name="apellidos" type="text" required>
+                </div>
+            </div>
+            <div>
+                <label for="email">Correo electrónico</label>
+                <input id="email" name="email" type="email" placeholder="tucorreo@ejemplo.com" required>
+            </div>
+            <div>
+                <label for="pass">Contraseña</label>
+                <input id="pass" name="password" type="password" aria-describedby="pass-described" pattern=".{8,}" placeholder="••••••••" required>
+                <small id="pass-described" class="mt-1 text-xs">Mínimo 8 caracteres.</small>
+            </div>
+            <div>
+                <label for="pass2">Repite la contraseña</label>
+                <input id="pass2" name="password2" type="password" pattern=".{8,}" placeholder="••••••••" required>
+            </div>
+            <button type="submit" class="w-full rounded-lg py-2.5 text-sm font-semibold text-white">Crear cuenta</button>
+        </form>
+
+        <p class="mt-6 text-center text-sm text-slate-500">
+            ¿Ya tienes cuenta? <a href="dashboard.html" class="font-medium">Inicia sesión</a>
+        </p>
+    </main>
+</body>
+</html>
