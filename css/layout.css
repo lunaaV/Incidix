@@ -1,0 +1,61 @@
+/* ASIDE */
+#openSidebar,
+#sidebar {
+    background-color: #111a2e;
+    border-color: #334155;
+}
+
+#openSidebar {
+    color: #cbd5e1;
+}
+
+#overlay {
+    background-color: rgba(0, 0, 0, 0.5);
+}
+
+#sidebar div {
+    border-color: #334155;
+}
+
+#sidebar .logo {
+    background: linear-gradient(135deg, #7c3aed, #6366f1);
+    color: #ffffff;
+}
+
+#sidebar h2 {
+    color: #f8fafc;
+}
+
+#sidebar p,
+#closeSidebar {
+    color: #94a3b8;
+}
+
+#closeSidebar:hover {
+    color: #ffffff;
+}
+
+#sidebar nav a {
+    color: #cbd5e1;
+    transition: background-color 0.2s, color 0.2s;
+}
+
+#sidebar nav a:hover {
+    background-color: #1e293b;
+    color: #ffffff;
+}
+
+#sidebar nav a[aria-current="page"] {
+    background-color: rgba(124, 58, 237, 0.2);
+    color: #ffffff;
+}
+
+#logoutBtn {
+    background-color: rgba(127, 29, 29, 0.3);
+    color: #f87171;
+    transition: background-color 0.2s;
+}
+
+#logoutBtn:hover {
+    background-color: rgba(127, 29, 29, 0.5);
+}
