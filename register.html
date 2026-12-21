@@ -4,7 +4,8 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Crear cuenta</title>
-    <link rel="stylesheet" href="css/register.css">
+    <link rel="stylesheet" href="./css/register.css">
+    <link rel="stylesheet" href="./css/toast.css">
     <script src="https://cdn.tailwindcss.com"></script>
 </head>
 <body class="flex min-h-screen items-center justify-center p-6">
@@ -19,7 +20,7 @@
         <h1 class="text-2xl font-bold">Crear cuenta</h1>
         <p id="text-muted" class="mt-1">Regístrate para enviar y seguir tus incidencias.</p>
 
-        <form class="mt-6 space-y-4">
+        <form id="form-register" class="mt-6 space-y-4">
             <div class="grid gap-4 sm:grid-cols-2">
                 <div>
                     <label for="name">Nombre</label>
@@ -43,12 +44,15 @@
                 <label for="pass2">Repite la contraseña</label>
                 <input id="pass2" name="password2" type="password" pattern=".{8,}" placeholder="••••••••" required>
             </div>
-            <button type="submit" class="w-full rounded-lg py-2.5 text-sm font-semibold text-white">Crear cuenta</button>
+            <button id="new-account" type="submit" class="w-full rounded-lg py-2.5 text-sm font-semibold text-white">Crear cuenta</button>
         </form>
 
         <p class="mt-6 text-center text-sm text-slate-500">
             ¿Ya tienes cuenta? <a href="dashboard.html" class="font-medium">Inicia sesión</a>
         </p>
     </main>
+
+    <script src="./js/dashboard.js"></script>
+    <script src="./js/toast.js"></script>
 </body>
 </html>
